@@ -1,0 +1,47 @@
+{
+  "updated": "2026-12-29",
+  "vehicles": {
+    "coupe": { "label": "Coupe (2-Door)", "factor": 0.88, "windows": 5 },
+    "sedan": { "label": "Sedan (4-Door)", "factor": 1.0, "windows": 5 },
+    "suv": { "label": "SUV / Crossover", "factor": 1.18, "windows": 7 },
+    "truck": { "label": "Pickup Truck (Crew Cab)", "factor": 1.12, "windows": 5 },
+    "minivan": { "label": "Minivan / Large SUV", "factor": 1.28, "windows": 9 }
+  },
+  "coverage": {
+    "full": { "label": "All Side + Rear Windows", "factor": 1.0 },
+    "front_two": { "label": "Front Two Windows Only", "factor": 0.38 },
+    "full_plus_windshield": { "label": "Full Car + Full Windshield", "factor": 1.38 },
+    "windshield_only": { "label": "Full Windshield Only", "factor": 0.45 }
+  },
+  "films": {
+    "dyed": { "label": "Dyed Film (Entry)", "base_low": 160, "base_high": 260, "heat_rejection": "30%–40%", "lifespan": "3–5 yrs" },
+    "carbon": { "label": "Carbon Film (Mid-Range)", "base_low": 260, "base_high": 420, "heat_rejection": "45%–55%", "lifespan": "7–10 yrs" },
+    "ceramic": { "label": "Ceramic Film (Popular)", "base_low": 390, "base_high": 620, "heat_rejection": "60%–75%", "lifespan": "Lifetime" },
+    "nano_ceramic": { "label": "Nano-Ceramic IR (Premium)", "base_low": 550, "base_high": 880, "heat_rejection": "80%–92%", "lifespan": "Lifetime" }
+  },
+  "zip_prefix_multipliers": {
+    "0": { "region": "Northeast / New England", "mult": 1.15 },
+    "1": { "region": "New York / Mid-Atlantic", "mult": 1.20 },
+    "2": { "region": "DC / Carolinas / Virginia", "mult": 1.03 },
+    "3": { "region": "Southeast / Florida / Georgia", "mult": 0.97 },
+    "4": { "region": "Midwest / Great Lakes", "mult": 0.96 },
+    "5": { "region": "Upper Midwest / Plains", "mult": 0.94 },
+    "6": { "region": "Illinois / Central", "mult": 1.04 },
+    "7": { "region": "Texas / South Central", "mult": 0.98 },
+    "8": { "region": "Mountain West / Southwest", "mult": 1.02 },
+    "9": { "region": "West Coast / California / PNW", "mult": 1.18 }
+  },
+  "removal": {
+    "per_side_window_low": 20,
+    "per_side_window_high": 40,
+    "rear_defroster_low": 75,
+    "rear_defroster_high": 160,
+    "windshield_low": 60,
+    "windshield_high": 120,
+    "age_multipliers": {
+      "fresh": { "label": "Under 3 years (peels cleanly)", "mult": 0.9 },
+      "aged": { "label": "3–7 years (moderate adhesive)", "mult": 1.15 },
+      "bubbled": { "label": "7+ years / purple & bubbled", "mult": 1.45 }
+    }
+  }
+}
