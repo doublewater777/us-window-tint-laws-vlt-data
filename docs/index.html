@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US Window Tint Laws &amp; Stacked VLT Open Dataset | TintCalc MIT Spec</title>
+  <meta name="description" content="Open-source MIT dataset for US automotive window tint statutory VLT limits, stacked optical VLT formula, and 2026 installation/removal cost benchmarks." />
+  <style>
+    :root { --bg:#0b1020; --card:#131b31; --text:#eef2ff; --muted:#9fb0d0; --accent:#38bdf8; --border:#243252; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge { display: inline-block; font-size: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(56,189,248,.14); border: 1px solid rgba(56,189,248,.35); color: var(--accent); margin-bottom: 12px; }
+    h1 { margin: 0 0 10px; font-size: 32px; line-height: 1.2; }
+    .lead { color: var(--muted); font-size: 16px; max-width: 760px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 32px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 10px; font-weight: 600; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+    .btn.primary { background: var(--accent); color: #071222; border-color: var(--accent); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+    h2 { margin: 0 0 12px; font-size: 20px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    code { background: rgba(255,255,255,.07); padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+    .tool { padding: 14px; border-radius: 10px; border: 1px solid var(--border); background: rgba(255,255,255,.02); }
+    .tool strong { display: block; margin-bottom: 4px; }
+    .tool span { font-size: 13px; color: var(--muted); }
+    footer { margin-top: 36px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">MIT Open Data · v1.0.0 · Maintained by TintCalc</span>
+    <h1>US Window Tint Laws &amp; Stacked VLT Open Dataset</h1>
+    <p class="lead">
+      Machine-readable statutory VLT limits, optical stacking math (<code>VLT_net = VLT_factory × VLT_film</code>), and 2026 US installation &amp; removal pricing benchmarks powering the free browser calculators at <a href="https://tintcalc.com/">TintCalc.com</a>.
+    </p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://tintcalc.com/">Open Interactive TintCalc Suite →</a>
+      <a class="btn" href="https://github.com/doublewater777/us-window-tint-laws-vlt-data">View MIT Source on GitHub</a>
+    </div>
+
+    <div class="card">
+      <h2>Interactive Browser Calculators (Zero Login, Zero AI)</h2>
+      <div class="grid">
+        <a class="tool" href="https://tintcalc.com/window-tint-percentages/">
+          <strong>Tint Percentage Chart</strong>
+          <span>Interactive 5%–70% VLT SVG shade visual comparison</span>
+        </a>
+        <a class="tool" href="https://tintcalc.com/window-tint-calculator/">
+          <strong>Stacked VLT Calculator</strong>
+          <span>Combine factory privacy glass + aftermarket film VLT</span>
+        </a>
+        <a class="tool" href="https://tintcalc.com/window-tint-cost-calculator/">
+          <strong>Tint Cost Calculator</strong>
+          <span>Dyed, Carbon, Ceramic &amp; Nano-Ceramic ZIP benchmarks</span>
+        </a>
+        <a class="tool" href="https://tintcalc.com/remove-window-tint-cost/">
+          <strong>Tint Removal Calculator</strong>
+          <span>Side glass, aged adhesive &amp; rear defroster cost ranges</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Statutory VLT Reference Snapshot (Top 5 States)</h2>
+      <table>
+        <thead>
+          <tr><th>State</th><th>Statute</th><th>Front Side Min</th><th>Back / Rear</th><th>Interactive Guide</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>California (CA)</td><td>CVC § 26708</td><td>70% net VLT</td><td>Any darkness (dual mirrors)</td><td><a href="https://tintcalc.com/tint-laws/california/">CA Tint Laws</a></td></tr>
+          <tr><td>Texas (TX)</td><td>Transp. Code § 547.613</td><td>25% net VLT</td><td>Any darkness (dual mirrors)</td><td><a href="https://tintcalc.com/tint-laws/texas/">TX Tint Laws</a></td></tr>
+          <tr><td>Florida (FL)</td><td>FS § 316.2953–2954</td><td>28% VLT</td><td>15% sedan / 6% SUV</td><td><a href="https://tintcalc.com/tint-laws/florida/">FL Tint Laws</a></td></tr>
+          <tr><td>New York (NY)</td><td>VTL § 375(12-a)</td><td>70% VLT</td><td>70% sedan / Any SUV</td><td><a href="https://tintcalc.com/tint-laws/new-york/">NY Tint Laws</a></td></tr>
+          <tr><td>Illinois (IL)</td><td>625 ILCS 5/12-503</td><td>35% VLT (standard)</td><td>35% sedan / Any SUV</td><td><a href="https://tintcalc.com/tint-laws/illinois/">IL Tint Laws</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Stacked VLT Optical Formula</h2>
+      <p>Factory-tinted automotive glass typically meters <code>70%–75% VLT</code> on front doors and <code>15%–24% VLT</code> on SUV/truck rear privacy glass. Applying aftermarket film multiplies transmission optically:</p>
+      <p><code>VLT_net = round((VLT_factory / 100) × (VLT_film / 100) × 100)</code></p>
+      <p>Example: <code>20%</code> film over <code>20%</code> factory SUV rear privacy glass yields <strong><code>4%</code> net VLT</strong> (darker than 5% limo tint). Verify any combination on the <a href="https://tintcalc.com/window-tint-calculator/">TintCalc Stacked VLT Calculator</a>.</p>
+    </div>
+
+    <footer>
+      MIT License · Open JSON files: <a href="https://github.com/doublewater777/us-window-tint-laws-vlt-data/blob/main/data/states.json">states.json</a> · <a href="https://github.com/doublewater777/us-window-tint-laws-vlt-data/blob/main/data/pricing.json">pricing.json</a> · <a href="https://github.com/doublewater777/us-window-tint-laws-vlt-data/blob/main/vlt_calc.mjs">vlt_calc.mjs</a> · Full interactive site: <a href="https://tintcalc.com/">tintcalc.com</a>
+    </footer>
+  </div>
+</body>
+</html>
